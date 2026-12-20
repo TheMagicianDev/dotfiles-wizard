@@ -2,23 +2,31 @@
 
 Work on progress.
 
-
 # VPS
+
 ## Setup zsh with plugins on vps
 
+Running latest on Main:
+
 ```sh
-rm -rf dotfiles-wizard; git clone https://github.com/TheMagicianDev/dotfiles-wizard.git; ./dotfiles-wizard/src/vps/setup-shell;
+rm -rf dotfiles-wizard && git clone --depth 1 https://github.com/TheMagicianDev/dotfiles-wizard.git && sh ./dotfiles-wizard/src/vps/setup-shell
 ```
 
-For safety as well avoiding breaking changes. You can use the one liner bellow to clone at a specific branch, version, release (revision)
+**For safety or avoiding breaking changes**. You can use the one liner bellow to clone at a specific branch, version, release tag (revision) and pin the version:
+
+Set ref to a `tag` or a `branch`:
 
 ```sh
-$version='v0.0.2';# some branch, release tag, commit hash
-rm -rf dotfiles-wizard; git clone --depth 1 -b $version https://github.com/TheMagicianDev/dotfiles-wizard.git; HOME=\"/root\" ./dotfiles-wizard/src/vps/setup-shell;
+ref='v0.0.5' && rm -rf dotfiles-wizard && git clone --depth 1 --branch "$ref" https://github.com/TheMagicianDev/dotfiles-wizard.git && sh ./dotfiles-wizard/src/vps/setup-shell
+```
+
+And if you want to use **commit hash**, Then you can run this with ref='<Commit Hash>':
+
+```sh
+ref='2c675e2c6e3e22364fbbad4a9768106642b8028f' && rm -rf dotfiles-wizard && mkdir -p dotfiles-wizard && git -C dotfiles-wizard init -q && git -C dotfiles-wizard remote add origin https://github.com/TheMagicianDev/dotfiles-wizard.git && git -C dotfiles-wizard fetch --depth 1 origin "$ref" && git -C dotfiles-wizard checkout -q FETCH_HEAD && sh ./dotfiles-wizard/src/vps/setup-shell
 ```
 
 # Macos
-
 
 # Considerations and features
 
