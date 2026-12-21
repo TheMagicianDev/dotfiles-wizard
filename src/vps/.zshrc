@@ -8,8 +8,11 @@ antigen use oh-my-zsh
 
 # Loading plugins
 
-## Default omyzsh plugins
-plugins=(git ubuntu composer github laravel sudo)
+## omyzsh plugins
+plugins=(
+    git gh ubuntu sudo
+    extract z colored-man-pages safe-paste
+)
 for plugin in "${plugins[@]}"; do
   antigen bundle $plugin
 done
