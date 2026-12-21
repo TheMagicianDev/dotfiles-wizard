@@ -9,7 +9,7 @@ Work on progress.
 - install `git` if not installed
 
 ```sh
-apt update && apt install git && apt install ca-certificates
+apt update && apt install git -y
 ```
 
 ## Setup zsh with plugins on vps
