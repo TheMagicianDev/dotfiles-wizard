@@ -25,7 +25,7 @@ rm -rf dotfiles-wizard && git clone --depth 1 https://github.com/TheMagicianDev/
 Set ref to a `tag` or a `branch`:
 
 ```sh
-ref='v0.0.6' && rm -rf dotfiles-wizard && git clone --depth 1 --branch "$ref" https://github.com/TheMagicianDev/dotfiles-wizard.git && ./dotfiles-wizard/src/vps/install-dependencies.sh && ./dotfiles-wizard/src/vps/setup-shell
+ref='v0.0.7' && rm -rf dotfiles-wizard && git clone --depth 1 --branch "$ref" https://github.com/TheMagicianDev/dotfiles-wizard.git && ./dotfiles-wizard/src/vps/install-dependencies.sh && ./dotfiles-wizard/src/vps/setup-shell
 ```
 
 And if you want to use **commit hash**, Then you can run this with ref='<Commit Hash>':
