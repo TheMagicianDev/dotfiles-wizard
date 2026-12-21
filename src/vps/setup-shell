@@ -43,8 +43,8 @@ fi
 
 # Installing antigen
 echo "installing antigen ..."
-if [ ! -e "$HOME/antigen.zsh" ]; then
-  if ! curl -L git.io/antigen >$HOME/antigen.zsh; then
+if [ ! -s "$HOME/antigen.zsh" ]; then
+  if ! curl -fsSL https://raw.githubusercontent.com/zsh-users/antigen/master/bin/antigen.zsh -o "$HOME/antigen.zsh"; then
     echo "Failed to install antigen!"
     exit 1
   fi
